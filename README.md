@@ -1,1 +1,1 @@
-Just dance
+This is an RAG-based LLM app that answers questions about Final Fantasy X lore.
